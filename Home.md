@@ -22,7 +22,12 @@ the application:
 | `SECRET_KEY_BASE`          | See [description](https://api.rubyonrails.org/classes/Rails/Application.html#method-i-secret_key_base). | |
 |                            | For `development` mode a acceptable value is already configured, in production mode this should be set to the output of `rails secret`. | |
 |                            | This is handled automatically when starting a docker container, or the `server` `make` target | |
+| `LOG_LEVEL`           | Sets the minimum [log level](https://guides.rubyonrails.org/v3.2.14/debugging_rails_applications.html#log-levels) | <dl><dt>dev/test</dt><dd>DEBUG</dd><dt>prod</dt><dd>INFO</dd></dl>  |
 | `SENTRY_API_KEY`           | The DSN for sending reports to the PPD Sentry account                   | None                       |
+| `SENTRY_BAND` | | env name  |
+| `SENTRY_ENABLED` | Allows for manually enabling/disabling of Sentry |  <dl><dt>dev/test</dt><dd>false</dd><dt>prod</dt><dd>true</dd></dl>  |
+| `SENTRY_ENVIRONMENT` | Allows for filtering in Sentry based on release environment | Rails Environment |
+| `SENTRY_HOSTNAME` | Allows for filtering in Sentry base on the application hostname | e.g. `localhost` |
 
 ### Prometheus monitoring
 
