@@ -16,7 +16,7 @@ the application:
 
 | name                       | description                                                             | default value              |
 | -------------------------- | ----------------------------------------------------------------------- | -------------------------- |
-| `API_SERVICE_URL`          | The base URL from which data is accessed, including the HTTP scheme eg. | None                       |
+| `API_SERVICE_URL`          | The base URL from which data is accessed, including the HTTP scheme eg. | <http://localhost:8888> [^1]                       |
 |                            | <http://localhost:8888> if running a `data-api service` locally         |                            |
 |                            | <http://data-api:8080>  if running a `data-api docker` image locally    |                            |
 | `SECRET_KEY_BASE`          | See [description](https://api.rubyonrails.org/classes/Rails/Application.html#method-i-secret_key_base). | |
@@ -107,3 +107,5 @@ Something roughly equivalent should be possible on Windows and Mac as well.
   * [Building and running from lr-data-api repository](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-Data-API#building-and-running-from-lr-data-api-repository)
   * [Running an existing ECR image](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-Data-API#running-an-existing-ecr-image)
   * [To run the Data API as a docker container](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-Data-API#to-run-the-data-api-as-a-docker-container)
+
+[^1]: Via Makefile on line 15
