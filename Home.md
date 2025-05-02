@@ -16,8 +16,8 @@ the application:
 
 | name                       | description                                                             | default value              |
 | -------------------------- | ----------------------------------------------------------------------- | -------------------------- |
-| `API_SERVICE_URL`          | The base URL from which data is accessed, including the HTTP scheme eg. | <http://localhost:8888> [^1]                       |
-|                            | <http://localhost:8888> if running a `data-api service` locally         |                            |
+| `API_SERVICE_URL`          | The base URL from which data is accessed, including the HTTP scheme eg. | <http://localhost:8888><sup>[1](#makefile)</sup>                       |
+|                            | <http://localhost:8888> if running a `data-api service` locally    |                            |
 |                            | <http://data-api:8080>  if running a `data-api docker` image locally    |                            |
 | `SECRET_KEY_BASE`          | See [description](https://api.rubyonrails.org/classes/Rails/Application.html#method-i-secret_key_base). | |
 |                            | For `development` mode a acceptable value is already configured, in production mode this should be set to the output of `rails secret`. | |
@@ -108,4 +108,4 @@ Something roughly equivalent should be possible on Windows and Mac as well.
   * [Running an existing ECR image](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-Data-API#running-an-existing-ecr-image)
   * [To run the Data API as a docker container](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-Data-API#to-run-the-data-api-as-a-docker-container)
 
-[^1]: Via Makefile on line 15
+<sub><a id="makefile">1:</a> Via Makefile on [line 15](https://github.com/epimorphics/ppd-explorer/blob/ef5756eaaec9ca7b3bf2633750dc129358f219f9/Makefile#L15)</sub>
