@@ -69,7 +69,7 @@ contained changes as well as the ability to diff agains the previous version.
 - Guards to ensure the required environment variables are set accordingly and
   trigger the build to fail noisily and log to the system.
 - Rails secret creation for `SECRET_KEY_BASE` assignment; see
-  [Runtime Configuration environment variables](#runtime-configuration-environment-variables).
+  [Runtime Configuration environment variables](https://github.com/epimorphics/ppd-explorer/wiki#runtime-configuration-environment-variables).
 
 ## Issues
 
