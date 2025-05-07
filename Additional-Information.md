@@ -1,5 +1,3 @@
-# Additional Information
-
 ## Coding standards
 
 ### Linting your changes
