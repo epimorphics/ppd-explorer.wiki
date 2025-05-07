@@ -9,6 +9,7 @@ Data](https://github.com/epimorphics/hmlr-linked-data/) project for more
 details.
 
 ## Operator Notes
+
 ### Runtime Configuration environment variables
 
 We use a number of environment variables to determine the runtime behaviour of
@@ -46,11 +47,11 @@ the application:
   count, labelled by message
 - `memory_used_mb` (gauge) Process memory usage in megabytes
 - `process_threads` (gauge) The number of currently threads, labelled by status:
-   - "aborting": If this thread is aborting
-   - "sleep": Returned if this thread is sleeping or waiting on I/O 
-   - "run": When this thread is executing
-   - "false": When this thread is terminated normally
-   - "nil": If the thread is terminated with an exception  
+  - "aborting": If this thread is aborting
+  - "sleep": Returned if this thread is sleeping or waiting on I/O
+  - "run": When this thread is executing
+  - "false": When this thread is terminated normally
+  - "nil": If the thread is terminated with an exception
 - `api_response_times` (histogram) Histogram of response times of successful API
   calls.
 
@@ -92,20 +93,21 @@ Using this approach, and assuming you install your local copy of Prometheus into
 Something roughly equivalent should be possible on Windows and Mac as well.
 
 ## Developer Notes
+
 - [Additional Information](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information)
-  * [Coding standards](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#coding-standards)
-  * [Running the tests](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#running-the-tests)
-  * [Deployment](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#deployment)
-    + [entrypoint.sh features](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#entrypointsh-features)
-  * [Issues](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#issues)
+  - [Coding standards](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#coding-standards)
+  - [Running the tests](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#running-the-tests)
+  - [Deployment](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#deployment)
+    - [entrypoint.sh features](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#entrypointsh-features)
+  - [Issues](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#issues)
 - [Running the app](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-app)
-  * [Locally](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-app#locally)
-    + [Running Rails as a server with a sub-directory via Makefile](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-app#running-rails-as-a-server-with-a-sub-directory-via-makefile)
-  * [As a docker container](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-app#as-a-docker-container)
-  * [Development and Production mode](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-app#development-and-production-mode)
+  - [Locally](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-app#locally)
+    - [Running Rails as a server with a sub-directory via Makefile](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-app#running-rails-as-a-server-with-a-sub-directory-via-makefile)
+  - [As a docker container](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-app#as-a-docker-container)
+  - [Development and Production mode](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-app#development-and-production-mode)
 - [Running the Data API](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-Data-API)
-  * [Building and running from lr-data-api repository](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-Data-API#building-and-running-from-lr-data-api-repository)
-  * [Running an existing ECR image](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-Data-API#running-an-existing-ecr-image)
-  * [To run the Data API as a docker container](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-Data-API#to-run-the-data-api-as-a-docker-container)
+  - [Building and running from lr-data-api repository](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-Data-API#building-and-running-from-lr-data-api-repository)
+  - [Running an existing ECR image](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-Data-API#running-an-existing-ecr-image)
+  - [To run the Data API as a docker container](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-Data-API#to-run-the-data-api-as-a-docker-container)
 
 <sub><a id="makefile">1:</a> Via Makefile on [line 15](https://github.com/epimorphics/ppd-explorer/blob/ef5756eaaec9ca7b3bf2633750dc129358f219f9/Makefile#L15)</sub>
