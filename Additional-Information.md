@@ -48,7 +48,7 @@ dependencies, or stale test data.
 The detailed deployment mapping is described in `deployment.yml`. At the time of
 writing, using the new infrastructure, the deployment process is as follows:
 
-- commits to the `dev-infrastructure` branch will deploy the dev server
+- commits to the `dev` branch will deploy the dev server
 - commits to the `preprod` branch will deploy the pre-production server
 - any commit on the `prod` branch will deploy the production server as a new
   release
