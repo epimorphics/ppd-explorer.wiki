@@ -25,9 +25,23 @@ errors are usually straightforward to fix.
 
 ### Running the tests
 
+Testing Rails applications locally helps catch issues before they reach
+production. Our test suite can include unit tests (models, helpers, and
+controllers), as well as integration tests.
+
+Run the full test suite with the following make target in your terminal:
+
 ```sh
-rails test
+make test
 ```
+
+For faster feedback during development:
+
+- Run a specific test file: `bundle exec rspec path/to/spec_file.rb`
+- Run a specific test: `bundle exec rspec path/to/spec_file.rb:42` (line number)
+
+If tests are failing, check for application setup issues, missing test
+dependencies, or stale test data.
 
 ### Deployment
 
