@@ -94,12 +94,6 @@ Something roughly equivalent should be possible on Windows and Mac as well.
 
 ## Developer Notes
 
-- [Additional Information](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information)
-  - [Coding standards](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#coding-standards)
-  - [Running the tests](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#running-the-tests)
-  - [Deployment](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#deployment)
-    - [entrypoint.sh features](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#entrypointsh-features)
-  - [Issues](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#issues)
 - [Running the app](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-app)
   - [Locally](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-app#locally)
     - [Running Rails as a server with a sub-directory via Makefile](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-app#running-rails-as-a-server-with-a-sub-directory-via-makefile)
@@ -109,5 +103,12 @@ Something roughly equivalent should be possible on Windows and Mac as well.
   - [Building and running from lr-data-api repository](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-Data-API#building-and-running-from-lr-data-api-repository)
   - [Running an existing ECR image](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-Data-API#running-an-existing-ecr-image)
   - [To run the Data API as a docker container](https://github.com/epimorphics/ppd-explorer/wiki/Running-the-Data-API#to-run-the-data-api-as-a-docker-container)
+- [Additional Information](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information)
+  - [Coding standards](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#coding-standards)
+    - [Linting your changes](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#linting-your-changes)
+    - [Running the tests](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#running-the-tests)
+  - [Deployment](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#deployment)
+    - [entrypoint.sh features](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#entrypointsh-features)
+  - [Issues](https://github.com/epimorphics/ppd-explorer/wiki/Additional-Information#issues)
 
 <sub><a id="makefile">1:</a> Via Makefile on [line 15](https://github.com/epimorphics/ppd-explorer/blob/ef5756eaaec9ca7b3bf2633750dc129358f219f9/Makefile#L15)</sub>
