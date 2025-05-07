@@ -69,8 +69,7 @@ include:
   `ActiveSupport::Notification` to Prometheus counter or gauge is performed.
 
 In addition to the metrics we define, there is a collection of standard metrics
-provided automatically by the [Ruby Prometheus
-client](https://github.com/prometheus/client_ruby)
+provided automatically by the [Ruby Prometheus client](https://github.com/prometheus/client_ruby)
 
 To test Prometheus when developing locally, there needs to be a Prometheus
 server running. Tip for Linux users: do not install the Prometheus apt package.
