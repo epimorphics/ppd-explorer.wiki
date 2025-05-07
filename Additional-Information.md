@@ -1,6 +1,27 @@
-### Coding standards
+# Additional Information
 
-Rubocop should always return no errors or warnings.
+## Coding standards
+
+### Linting your changes
+
+Rubocop helps us maintain consistent code quality by enforcing style guidelines
+and catching potential bugs by ensuring:
+
+- Consistent formatting makes code easier to read and maintain
+- Early detection of code smells and potential bugs
+- Encourages developers to follow current best practices for Rails applications
+
+Rubocop might fail due to style violations, syntax errors, or when new rules
+conflict with existing code.
+
+To run rubocop on your changes, use the following make target in your terminal:
+
+```sh
+make lint
+```
+
+Rubocop should always return no errors or warnings. Don't worry though, the
+errors are usually straightforward to fix.
 
 ### Running the tests
 
