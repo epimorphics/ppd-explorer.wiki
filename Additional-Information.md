@@ -48,9 +48,10 @@ dependencies, or stale test data.
 The detailed deployment mapping is described in `deployment.yml`. At the time of
 writing, using the new infrastructure, the deployment process is as follows:
 
-- commits to the `dev` branch will deploy the dev server
-- commits to the `preprod` branch will deploy the pre-production server
-- any commit on the `prod` branch will deploy the production server as a new
+- commits to the `dev` branch will deploy the [dev](https://hmlr-dev-pres.epimorphics.net/app/ppd/) server
+- commits to the `preprod` branch will deploy the [pre-production](https://hmlr-preprod-pres.epimorphics.net/app/ppd/) server
+  - Pre-production is secured by authentication, please request access if needed
+- any commit on the `prod` branch will deploy the [production](https://landregistry.data.gov.uk/app/ppd/) server as a new
   release
 
 If the commit is a "new" release, the deployment should be tagged with the same
