@@ -41,7 +41,7 @@ For faster feedback during development:
 If tests are failing, check for application setup issues, missing test
 dependencies, or stale test data.
 
-### Deployment
+## Deployment
 
 The detailed deployment mapping is described in `deployment.yml`. At the time of
 writing, using the new infrastructure, the deployment process is as follows:
@@ -62,7 +62,7 @@ release on the repository using the same semantic version number. Utilise the
 `Generate release notes from commit log` option to create specific notes on the
 contained changes as well as the ability to diff agains the previous version.
 
-#### `entrypoint.sh` features
+### `entrypoint.sh` features
 
 - Workaround to removing the PID lock of the Rails process in the event of the
   application crashing and not releasing the process.
@@ -71,7 +71,7 @@ contained changes as well as the ability to diff agains the previous version.
 - Rails secret creation for `SECRET_KEY_BASE` assignment; see
   [Runtime Configuration environment variables](#runtime-configuration-environment-variables).
 
-### Issues
+## Issues
 
 Please add issues to the [shared issues
 list](https://github.com/epimorphics/hmlr-linked-data/issues)
