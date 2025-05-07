@@ -50,10 +50,10 @@ For developing rails applications you can start the server locally using the
 following command:
 
 ```sh
-rails server
+make server
 ```
 
-and visit <localhost:3000> in your browser.
+and visit <localhost:3001> in your browser.
 
 To change to using `production` mode use the `-e` option; or to change to a
 different port use the `-p` option.
