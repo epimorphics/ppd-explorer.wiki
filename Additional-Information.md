@@ -70,9 +70,8 @@ contained changes as well as the ability to diff agains the previous version.
   application crashing and not releasing the process.
 - Guards to ensure the required environment variables are set accordingly and
   trigger the build to fail noisily and log to the system.
-- Rails secret creation for `SECRET_KEY_BASE` assignment; see [Runtime
-  Configuration environment
-  variables](#runtime-configuration-environment-variables).
+- Rails secret creation for `SECRET_KEY_BASE` assignment; see
+  [Runtime Configuration environment variables](#runtime-configuration-environment-variables).
 
 ### Issues
 
